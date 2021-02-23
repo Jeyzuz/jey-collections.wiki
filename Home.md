@@ -2,7 +2,7 @@
 
 Generic implementation of a QuadTree. Useful for quick spatial lookups. Stores elements in quadrants, further splitting when quadrants fill to a configurable threshold.
 
-![](/wiki/images/quadtree-1.png)
+![QuadTree](../wiki/images/quadtree-1.png?raw=true)
 
 Includes a ShapeRenderer demo which highlights how the lookups work. Currently there are 3 retrieval modes:
 
