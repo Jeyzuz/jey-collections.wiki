@@ -1,4 +1,4 @@
-#QuadTree<T>#
+# #QuadTree<T>#
 
 ## Generic implementation of a QuadTree. Quick spatial lookup.
 
